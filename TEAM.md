@@ -1,11 +1,15 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Bùi Quang Huy (nhóm cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603469
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Bùi Quang Huy | 202603469 | P1 kiêm P3 | Hợp đồng và quy lỗi |
+| Bùi Quang Huy | 202603469 | P2 kiêm P5 | Đo lường, so cặp, hồ sơ và demo |
+| Bùi Quang Huy | 202603469 | P4 | Sửa sản phẩm |
+
+Ba dòng phân công thuộc cùng một học viên, Bùi Quang Huy, thực hiện CP0–CP6.
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
@@ -18,3 +22,5 @@
 Nhóm 4 người: P2 kiêm P5. Nhóm 3 người: P1 kiêm P3, P2 kiêm P5. Ở CP4, cả nhóm cùng đọc bảng quy lỗi; P4 sửa, một người khác đọc lại diff trước khi commit.
 
 Điền tệp này trước phút 15. Cột MSHV chỉ ghi chữ số: `submit-check` dùng nó để tìm `submission/INDIVIDUAL/<MSHV>.md` của từng người, và chữ số cuối chọn lát cắt phân tích cá nhân.
+
+MSHV đầy đủ là `2A202603469`. Cột MSHV dùng phần số theo định dạng trình kiểm tra.
